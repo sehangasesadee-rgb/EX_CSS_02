@@ -1,10 +1,171 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+
+<!--<head>-->
+<!--  <meta charset="UTF-8">-->
+<!--  <meta name="keywords" content="web, html, css, javascript, js, java, python">-->
+<!--  <meta name="description" content="World best web development tutorials">-->
+<!--  <meta name="author" content="IJSE">-->
+<!--  <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+
+<!--  <title>Media Query</title>-->
+
+<!--  <style>-->
+
+<!--    /*///////////////////////////size wens weddi pata wens wenna//////////////////////////////////////////*/-->
+<!--    /*h1{*/-->
+<!--    /*  color: red;*/-->
+<!--    /*}*/-->
+<!--    /*@media all and  (max-width: 800px){*/-->
+<!--    /*  h1{*/-->
+<!--    /*    color: greenyellow;*/-->
+<!--    /*  }*/-->
+<!--    /*}*/-->
+<!--    /*//////////////////////////////////*/-->
+
+
+<!--/*////////////////////size wens weddi kotuwa rawmk wela pata wens wenn//////////////////*/-->
+<!--/*    div{*/-->
+<!--/*      width: 200px;*/-->
+<!--/*      aspect-ratio: 1/1;*/-->
+<!--/*      background: pink;*/-->
+<!--/*      border: 2px solid red;*/-->
+
+<!--/*    }*/-->
+<!--/*!*    @media all and (max-width: 800px){*!*/-->
+<!--/*!*      div{*!*/-->
+<!--/*!*        background: deeppink;*!*/-->
+<!--/*!*        border-radius: 100px;*!*/-->
+<!--/*!*      }*!*/-->
+
+<!--/*@media all and (min-width: 800px) and (max-width: 1000px) {}*/-->
+<!--/*    @media all and (min-width: 800px) and (max-width: 1000px) {*/-->
+<!--/*      div{*/-->
+<!--/*        background: red ;*/-->
+<!--/*        border-radius: 100px;*/-->
+<!--/*      }*/-->
+<!--/*    }*/-->
+<!--/*    }*/-->
+<!--/*/////////////////////////////////////////////////////////////////////////*/-->
+
+<!--    section{-->
+<!--      width: 1000px;-->
+<!--      display: grid;-->
+<!--      grid-template-columns:repeat(4,1fr) ;-->
+<!--    }-->
+
+<!--    div{-->
+<!--      height: 500px;-->
+<!--      border: 5px solid red;-->
+<!--      background-image: url("../assets/softwareengineer.jpg");-->
+<!--      background-repeat: no-repeat;-->
+<!--      background-position: center;-->
+<!--      background-size: cover;-->
+<!--    }-->
+
+<!--    @media all and(max-width: 1300px) {-->
+<!--      section{-->
+<!--        grid-template-columns: repeat(3,1fr);-->
+<!--      }-->
+
+<!--    }-->
+<!--    @media all and(max-width: 1000px) {-->
+<!--      section{grid-template-columns:repeat(2,1fr) }-->
+
+<!--    }-->
+<!--    @media all and(max-width: 500px) {-->
+<!--      section{-->
+<!--        grid-template-columns: repeat(1,1fr);-->
+<!--      }-->
+
+<!--    }-->
+
+<!--  </style>-->
+
+<!--</head>-->
+
+<!--<body>-->
+<!--<section>-->
+<!--  <div></div>-->
+<!--  <div></div>-->
+<!--  <div></div>-->
+<!--  <div></div>-->
+
+<!--</section>-->
+
+<!--</body>-->
+
+<!--</html>-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="keywords" content="web, html, css, javascript, js, java, python">
+    <meta name="description" content="World best web development tutorials">
+    <meta name="author" content="IJSE">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+
+    <link rel="stylesheet" href="../assets/lib/normalize.css">
+    <link rel="stylesheet" href="https://www.hxstrive.com/cdn/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        section{
+            width: 1000px;
+            height: 600px;
+            border: 5px solid green;
+        }
+        div{
+            width: 200px;
+            height: 100px;
+            aspect-ratio: 1/1;
+            background: mediumaquamarine;
+            animation-name:move;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+
+
+        }
+        @keyframes move {
+            0%{
+                margin-left: 0px;
+                background-color: green;
+                margin-top: 0;
+                transform: rotate(360deg);
+                border-radius: 10px;
+            }
+            25%{
+                margin-left: 900px;
+                background-color: mediumaquamarine;
+                margin-top: 0;
+                border-radius: 10px;
+
+            }
+            50%{
+                margin-left: 900px;
+                background-color: greenyellow;
+                margin-top: 500px;
+                border-radius: 10px;
+            }
+            75%{
+                margin-left: 0px;
+                background-color: greenyellow;
+                margin-top: 500px;
+                border-radius: 10px;
+            }
+
+        }
+
+
+    </style>
+
 </head>
 <body>
+<section>
+    <div></div>
+</section>
+
 
 </body>
 </html>
